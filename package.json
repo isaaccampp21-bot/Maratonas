@@ -1,0 +1,26 @@
+{
+  "license": "0BSD",
+  "main": "index.js",
+  "dependencies": {
+    "expo": "~56.0.24",
+    "expo-status-bar": "~56.0.4",
+    "react": "19.2.3",
+    "react-native": "0.85.3",
+    "expo-font": "~56.0.7",
+    "expo-video": "~56.0.0",
+    "expo-linking": "~56.0.0",
+    "expo-web-browser": "~56.0.0",
+    "react-native-svg": "15.15.4",
+    "expo-image-picker": "~56.0.25",
+    "expo-linear-gradient": "~56.0.4",
+    "@expo-google-fonts/bebas-neue": "*",
+    "@react-native-async-storage/async-storage": "2.2.0"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "private": true
+}
